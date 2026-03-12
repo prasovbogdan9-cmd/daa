@@ -1,0 +1,13 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-image: repeating-linear-gradient(90deg, rgb(140,124,217) 0px, rgb(140,124,217) 94px,rgb(166,227,188) 94px, rgb(166,227,188) 108px,rgb(238, 226, 37) 108px, rgb(238, 226, 37) 112px,rgb(102, 192, 55) 112px, rgb(102, 192, 55) 146px,rgb(193, 215, 43) 146px, rgb(193, 215, 43) 198px,rgb(57, 180, 61) 198px, rgb(57, 180, 61) 330px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
